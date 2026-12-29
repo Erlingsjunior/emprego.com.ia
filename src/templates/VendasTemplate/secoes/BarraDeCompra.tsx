@@ -1,10 +1,10 @@
 import { Preco } from './Preco'
 
-/** Fica no pé da tela do celular. */
+/** Fica no pé da tela do celular. A última linha deixa livre o canto direito, onde a Netlify põe o selo dela. */
 export function BarraDeCompra({ href, rotulo }: { href: string; rotulo: string }) {
   return (
     <>
-      <div className="h-24 sm:hidden" aria-hidden="true" />
+      <div className="h-36 sm:hidden" aria-hidden="true" />
       <div className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border)] bg-[var(--bg)]/95 px-4 pt-3 pb-[max(.5rem,env(safe-area-inset-bottom))] backdrop-blur sm:hidden">
         <div className="flex items-center gap-3">
           <div className="shrink-0">
@@ -15,7 +15,7 @@ export function BarraDeCompra({ href, rotulo }: { href: string; rotulo: string }
             {rotulo}
           </a>
         </div>
-        <p className="pt-1.5 pb-1 text-center text-xs font-semibold text-[var(--dim)]">Pix · liberação automática · garantia de 7 dias</p>
+        <p className="flex min-h-14 max-w-[calc(100%-11.5rem)] items-center text-xs font-semibold text-[var(--dim)]">Pix · liberação automática · garantia de 7 dias</p>
       </div>
     </>
   )
