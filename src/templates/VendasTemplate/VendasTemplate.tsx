@@ -14,6 +14,7 @@ import { Oferta } from './secoes/Oferta'
 import { Perguntas } from './secoes/Perguntas'
 import { PorDentro } from './secoes/PorDentro'
 import { Relogio } from './secoes/Relogio'
+import { Resgate } from './secoes/Resgate'
 import { Rodape } from './secoes/Rodape'
 import { SecaoVideo } from './secoes/SecaoVideo'
 import { Segredo } from './secoes/Segredo'
@@ -39,6 +40,7 @@ export function VendasTemplate(props: VendasTemplateProps) {
   return (
     <div className={s.tela}>
       <Relogio />
+      <Resgate linkCompra={props.linkCompra} />
       <Navegacao linkCompra={props.linkCompra} />
       <main>
         <Abertura linkCompra={props.linkCompra} />

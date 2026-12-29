@@ -14,7 +14,7 @@ export function Fecho({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
       <p className="mx-auto mt-5 max-w-xl leading-relaxed text-[var(--dim)]">
         Por menos que um lanche, você monta seu agente de vagas — e tem 7 dias de garantia pra testar com o guia na mão.
       </p>
-      <p className="mt-3 text-sm font-bold text-[var(--accent)]"><Preco /> · Pix · liberação imediata · garantia de 7 dias</p>
+      <p className="mt-3 text-sm font-bold text-[var(--accent)]"><Preco /> · liberação imediata · garantia de 7 dias</p>
     </section>
   )
 }

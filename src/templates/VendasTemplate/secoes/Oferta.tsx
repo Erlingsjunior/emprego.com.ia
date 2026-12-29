@@ -1,6 +1,6 @@
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { Confianca } from './Confianca'
-import { Preco } from './Preco'
+import { CondicaoDoPreco, Preco } from './Preco'
 import { estilos as s } from '../VendasTemplate.styles'
 
 export function Oferta({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
@@ -19,6 +19,7 @@ export function Oferta({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) 
         <p className="absolute -top-3.5 left-6 rounded-full bg-[var(--accent)] px-3 py-1 text-xs font-black text-[var(--on-accent)]">TUDO INCLUÍDO</p>
         <h3 className="text-xl font-black">Guia completo + prompts prontos</h3>
         <p className="mt-4 text-[2.1rem] font-black tracking-tight sm:text-5xl"><Preco /></p>
+        <CondicaoDoPreco />
         <p className="mt-1 text-sm text-[var(--dim)]">pagamento único · menos de R$ 1 por dia no primeiro mês</p>
         <ul className="mt-6 grid gap-3 leading-relaxed sm:grid-cols-2">
           <li>✓ Guia completo em PDF, passo a passo explicado pra leigo</li>

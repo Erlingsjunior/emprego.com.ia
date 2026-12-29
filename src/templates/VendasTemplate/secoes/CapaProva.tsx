@@ -23,7 +23,7 @@ export function CapaProva() {
         <div className="mt-5 grid gap-3 font-semibold text-[var(--dim)] sm:grid-cols-2">
           <p>📖 Prévia real do guia, do agente monitor e da enquete profunda que reajusta seu LinkedIn e currículo</p>
           <p>🧠 Quem é o Erling: anos de stack, empresas, 3 apps próprios e chatbots de IA</p>
-          <p>💸 Preço: <Preco />, Pix e garantia de 7 dias</p>
+          <p>💸 Preço: <Preco /> e garantia de 7 dias</p>
           <p>❓ Suas objeções respondidas, sem rodeio</p>
         </div>
         <div className="mt-7">

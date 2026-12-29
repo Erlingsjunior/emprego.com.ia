@@ -49,7 +49,7 @@ export function Perguntas() {
             ],
             [
               'Como funciona o preço com relógio?',
-              'Quando você entra no site pela primeira vez, começa um relógio de 25 minutos. Comprando dentro dele, você paga R$ 24,90. Depois, o preço é R$ 29,90. O produto é o mesmo: o guia em PDF e os 6 prompts preenchidos com a sua carreira.',
+              'Quando você entra no site pela primeira vez, começa um relógio de 25 minutos. Dentro dele, você paga R$ 24,90 no Pix ou no cartão. Depois, continua R$ 24,90 no Pix, e no cartão passa a R$ 29,90. O produto é o mesmo: o guia em PDF e os 6 prompts preenchidos com a sua carreira.',
             ],
           ].map(([q, a]) => (
             <details key={q} className="rounded-2xl bg-[#0a1c2e] px-5 py-4">

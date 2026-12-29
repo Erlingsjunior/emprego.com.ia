@@ -132,7 +132,7 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
         </div>
         <div className="mt-10">
           <BotaoComprar href={linkCompra}>QUERO APRENDER COM QUEM FAZ →</BotaoComprar>
-          <p className="mt-3 text-sm font-semibold text-[var(--dim)]"><Preco /> · Pix · liberação imediata · garantia de 7 dias</p>
+          <p className="mt-3 text-sm font-semibold text-[var(--dim)]"><Preco /> · liberação imediata · garantia de 7 dias</p>
         </div>
         <div className="mt-10 grid gap-4 sm:grid-cols-2">
           <div className="rounded-2xl bg-[#0a1c2e] p-6">
