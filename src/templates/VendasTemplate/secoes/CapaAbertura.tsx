@@ -3,6 +3,17 @@ import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { ArteDaCapa } from './ArteDaCapa'
 
+/** Cada item fica inteiro na linha: o texto quebra só entre um e outro. */
+function ItensEmLinha({ itens, forte = false }: { itens: string[]; forte?: boolean }) {
+  return (
+    <ul className={`mt-2 flex flex-wrap gap-1.5 text-[13px] ${forte ? 'font-bold text-white' : ''}`}>
+      {itens.map((item) => (
+        <li key={item} className="whitespace-nowrap rounded-full border border-white/20 px-2.5 py-0.5">{item}</li>
+      ))}
+    </ul>
+  )
+}
+
 export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
   return (
     <section className="relative overflow-hidden">
@@ -98,16 +109,17 @@ export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCo
 
           <div className="mx-auto w-full max-w-[340px]">
             <ArteDaCapa />
-            <p className="mt-4 rounded-2xl border border-white/20 bg-black/45 p-4 text-sm leading-relaxed text-[#d7e6f5] backdrop-blur">
-              <strong className="text-white">
-                “A IA não vai tirar seu emprego. <span className="rounded-md bg-[var(--accent)] px-1.5 text-[var(--on-accent)]">Quem usa IA vai.</span>”
-              </strong>
-              <br />— Erling Sriubas, tech lead, pioneiro de design system no Brasil, Bosch · Delta Energia · Unimed · 99.
-              <br />
-              <span className="font-bold text-white">
-                React 8+ · TypeScript 6+ · Next 5+ · Mobile 4+ · 3 livros escritos · 3 aplicativos próprios · chatbots de IA
-              </span>
-            </p>
+            <div className="mt-4 rounded-2xl border border-white/20 bg-black/45 p-4 text-sm leading-relaxed text-[#d7e6f5] backdrop-blur">
+              <p className="text-base font-black leading-snug text-white">
+                <span className="block">A IA não vai tirar seu emprego.</span>
+                <span className="mt-1.5 inline-block whitespace-nowrap rounded-md bg-[var(--accent)] px-2 py-0.5 text-[var(--on-accent)]">Quem usa IA vai.</span>
+              </p>
+              <p className="mt-3">
+                <strong className="text-white">Erling Sriubas</strong>, tech lead, pioneiro de design system no Brasil.
+              </p>
+              <ItensEmLinha itens={['Bosch', 'Delta Energia', 'Unimed', '99']} />
+              <ItensEmLinha forte itens={['React 8+', 'TypeScript 6+', 'Next 5+', 'Mobile 4+', '3 livros escritos', '3 aplicativos próprios', 'Chatbots de IA']} />
+            </div>
           </div>
         </div>
       </div>
