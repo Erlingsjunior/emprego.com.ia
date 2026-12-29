@@ -1,6 +1,6 @@
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 
-export function Navegacao({ linkCompleta, videoUrl }: Pick<VendasTemplateProps, 'linkCompleta' | 'videoUrl'>) {
+export function Navegacao({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
   return (
     <div className="mx-auto max-w-5xl px-5 pt-5">
       <div className="flex items-center justify-between gap-3">
@@ -16,7 +16,7 @@ export function Navegacao({ linkCompleta, videoUrl }: Pick<VendasTemplateProps, 
       </div>
       <nav aria-label="Nesta página" className="mt-4 flex flex-wrap gap-2">
         {[
-          ...(videoUrl ? [['#video', '🎬 Vídeo']] : []),
+          ['#video', '🎬 Vídeo'],
           ['#como-funciona', '⚙️ Como funciona'],
           ['#por-dentro', '📖 Por dentro do guia'],
           ['#enquete', '🎤 Enquete profunda'],

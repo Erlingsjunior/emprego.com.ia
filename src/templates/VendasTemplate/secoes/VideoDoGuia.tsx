@@ -1,31 +1,14 @@
-import Image from 'next/image'
-import type { VendasTemplateProps } from '../VendasTemplate.types'
-
-/** Com vídeo, o player. Sem vídeo, só a arte, sem botão que não toca nada. */
-export function VideoDoGuia({ videoUrl, emPe = false }: Pick<VendasTemplateProps, 'videoUrl'> & { emPe?: boolean }) {
-  const moldura = `relative w-full overflow-hidden rounded-3xl border border-[var(--border)] ${emPe ? 'aspect-[9/14] max-h-[560px]' : 'aspect-video'}`
-  if (videoUrl) {
-    return (
-      <div className={`${moldura} bg-black`}>
-        <iframe
-          src={videoUrl}
-          title="Vídeo do Erling Sriubas explicando o guia Emprego com IA"
-          className="h-full w-full"
-          loading="lazy"
-          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-        />
-      </div>
-    )
-  }
+/** Vídeo em pé, já legendado. Só baixa quando a pessoa aperta o play, para não gastar a internet dela nem a hospedagem. */
+export function VideoDoGuia() {
   return (
-    <div className={moldura}>
-      <Image
-        src="/emprego/fissura-capa.webp"
-        alt="Ilustração: uma fissura luminosa separa a fila de quem espera da pessoa que atravessa para o lado das oportunidades"
-        fill
-        sizes="(min-width: 1024px) 340px, 100vw"
-        className="object-cover object-[center_62%]"
-      />
-    </div>
+    <video
+      src="/emprego/video-guia.mp4"
+      poster="/emprego/video-guia.webp"
+      controls
+      playsInline
+      preload="none"
+      aria-label="Vídeo do Erling Sriubas apresentando o guia Emprego com IA"
+      className="aspect-[9/16] w-full max-w-[340px] rounded-3xl border border-[var(--border)] bg-black"
+    />
   )
 }

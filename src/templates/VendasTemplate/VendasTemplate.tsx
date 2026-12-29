@@ -24,7 +24,7 @@ export function CapaVendas(props: VendasTemplateProps) {
   return (
     <div className={s.tela}>
       <main>
-        <CapaAbertura linkCompleta={props.linkCompleta} videoUrl={props.videoUrl} />
+        <CapaAbertura linkCompleta={props.linkCompleta} />
         <CapaProva />
       </main>
       <Rodape />
@@ -37,10 +37,10 @@ export function CapaVendas(props: VendasTemplateProps) {
 export function VendasTemplate(props: VendasTemplateProps) {
   return (
     <div className={s.tela}>
-      <Navegacao linkCompleta={props.linkCompleta} videoUrl={props.videoUrl} />
+      <Navegacao linkCompleta={props.linkCompleta} />
       <main>
         <Abertura linkCompleta={props.linkCompleta} />
-        {props.videoUrl && <SecaoVideo linkCompleta={props.linkCompleta} videoUrl={props.videoUrl} />}
+        <SecaoVideo linkCompleta={props.linkCompleta} />
         <Dor />
         <Segredo />
         <Sistema linkCompleta={props.linkCompleta} />

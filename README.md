@@ -18,8 +18,8 @@ npm run dev   # http://localhost:3001/emprego
 
 - **Textos:** um arquivo por seção em `src/templates/VendasTemplate/secoes/`.
 - **Preço:** mude no painel do QIAO **e** aqui. O teste `npm test` acusa preço diferente dos combinados.
-- **Vídeo:** preencha `NEXT_PUBLIC_VIDEO_URL`.
+- **Vídeo:** troque `public/video-guia.mp4` (e a imagem `video-guia.webp`). São 7 MB por pessoa que assiste.
 
 ## Publicar
 
-É um projeto próprio na Vercel, sem segredo nenhum. No projeto do QIAO, a variável `PAGINA_EMPREGO_URL` recebe o endereço `.vercel.app` deste aqui. Assim a página aparece em `qiao.tisunami.com/emprego`.
+É um projeto próprio na Netlify, sem segredo nenhum. No projeto do QIAO, a variável `PAGINA_EMPREGO_URL` recebe o endereço `.netlify.app` deste aqui. Assim a página aparece em `qiao.tisunami.com/emprego`.

@@ -1,9 +1,9 @@
 import Image from 'next/image'
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
-import { VideoDoGuia } from './VideoDoGuia'
+import { ArteDaCapa } from './ArteDaCapa'
 
-export function CapaAbertura({ linkCompleta, videoUrl }: Pick<VendasTemplateProps, 'linkCompleta' | 'videoUrl'>) {
+export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
   return (
     <section className="relative overflow-hidden">
       <Image
@@ -97,7 +97,7 @@ export function CapaAbertura({ linkCompleta, videoUrl }: Pick<VendasTemplateProp
           </div>
 
           <div className="mx-auto w-full max-w-[340px]">
-            <VideoDoGuia videoUrl={videoUrl} emPe />
+            <ArteDaCapa />
             <p className="mt-4 rounded-2xl border border-white/20 bg-black/45 p-4 text-sm leading-relaxed text-[#d7e6f5] backdrop-blur">
               <strong className="text-white">
                 “A IA não vai tirar seu emprego. <span className="rounded-md bg-[var(--accent)] px-1.5 text-[var(--on-accent)]">Quem usa IA vai.</span>”
