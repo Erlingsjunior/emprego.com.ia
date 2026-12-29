@@ -1,6 +1,8 @@
+import type { VendasTemplateProps } from '../VendasTemplate.types'
+import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function PorDentro() {
+export function PorDentro({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
   return (
     <section id="por-dentro" className="mx-auto max-w-5xl scroll-mt-6 px-5 pb-16">
       <h2 className={s.titulo}>Veja por dentro antes de comprar</h2>
@@ -108,6 +110,9 @@ A CADA 10 MINUTOS, no horário que eu defini, varra:
             <p className="mt-1 leading-relaxed text-[var(--dim)]">{body}</p>
           </div>
         ))}
+      </div>
+      <div className="mt-10">
+        <BotaoComprar href={linkCompleta}>QUERO SUBIR NA FILA →</BotaoComprar>
       </div>
     </section>
   )

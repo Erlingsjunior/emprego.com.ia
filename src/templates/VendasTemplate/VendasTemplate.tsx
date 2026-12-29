@@ -9,7 +9,6 @@ import { Conta } from './secoes/Conta'
 import { Conteudo } from './secoes/Conteudo'
 import { Dor } from './secoes/Dor'
 import { Fecho } from './secoes/Fecho'
-import { Livros } from './secoes/Livros'
 import { Navegacao } from './secoes/Navegacao'
 import { Oferta } from './secoes/Oferta'
 import { Perguntas } from './secoes/Perguntas'
@@ -41,13 +40,12 @@ export function VendasTemplate(props: VendasTemplateProps) {
       <main>
         <Abertura linkCompleta={props.linkCompleta} />
         <SecaoVideo linkCompleta={props.linkCompleta} />
-        <Dor />
-        <Segredo />
+        <Dor linkCompleta={props.linkCompleta} />
+        <Segredo linkCompleta={props.linkCompleta} />
         <Sistema linkCompleta={props.linkCompleta} />
-        <Conteudo />
-        <PorDentro />
+        <Conteudo linkCompleta={props.linkCompleta} />
+        <PorDentro linkCompleta={props.linkCompleta} />
         <Autor linkCompleta={props.linkCompleta} />
-        <Livros />
         <Conta linkCompleta={props.linkCompleta} />
         <Oferta linkCompleta={props.linkCompleta} linkNormal={props.linkNormal} />
         <Perguntas />

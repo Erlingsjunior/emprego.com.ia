@@ -21,7 +21,6 @@ export function Navegacao({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompl
           ['#por-dentro', '📖 Por dentro do guia'],
           ['#enquete', '🎤 Enquete profunda'],
           ['#autor', '🧠 Quem ensina'],
-          ['#livros', '📚 Livros do Erling'],
           ['#oferta', '💸 Preço'],
           ['#faq', '❓ Perguntas'],
         ].map(([href, label]) => (

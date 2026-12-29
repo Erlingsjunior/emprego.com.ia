@@ -1,6 +1,8 @@
+import type { VendasTemplateProps } from '../VendasTemplate.types'
+import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function Conteudo() {
+export function Conteudo({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
   return (
     <section className="mx-auto max-w-5xl px-5 py-16">
       <h2 className={s.titulo}>Dentro do guia: tudo que você recebe</h2>
@@ -27,6 +29,9 @@ export function Conteudo() {
             <p className="mt-1.5 leading-relaxed text-[var(--dim)]">{body}</p>
           </div>
         ))}
+      </div>
+      <div className="mt-10">
+        <BotaoComprar href={linkCompleta}>QUERO USAR A IA A MEU FAVOR →</BotaoComprar>
       </div>
     </section>
   )

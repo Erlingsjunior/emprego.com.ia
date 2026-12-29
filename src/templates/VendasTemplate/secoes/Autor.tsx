@@ -72,20 +72,6 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
             faz jogos e já escreveu <strong className="text-[var(--text)]">3 livros</strong>.
           </p>
           <p>
-            No livro <strong className="text-[var(--text)]">Fissura</strong>, um mundo é separado do outro por uma barreira física, com IA e tecnologia dos dois
-            lados sem se tocar. No nosso mundo, a barreira que está se formando é <strong className="text-[var(--text)]">intelectual e digital</strong>: de um
-            lado, quem domina IA; do outro, quem ficou de fora — e só percebe quando a vaga some. Erling escreveu essa história antes de ela acontecer. Este
-            guia é o mapa para você atravessar para o lado certo.
-          </p>
-          <p>
-            É também autor do <strong className="text-[var(--text)]">Tratado da Consciência Real</strong>, publicado no{' '}
-            <a href="https://apptagged.com/manifesto/" target="_blank" rel="noreferrer" className="font-bold text-[var(--blue-bright)] underline">
-              apptagged.com
-            </a>
-            : pensar, testemunhar e agir para existir com peso. É a mesma ideia aplicada à sua recolocação — não basta existir no LinkedIn, você precisa
-            aparecer com peso, na hora certa, na frente da fila.
-          </p>
-          <p>
             É esse <strong className="text-[var(--text)]">conhecimento digital completo</strong> — código, design system, mobile, IA, chatbots, produto próprio,
             livro e conteúdo — que está por trás do guia. Quem já construiu o produto inteiro enxerga o mercado inteiro: como a vaga nasce, como o recrutador
             lê, como a automação entra e onde você precisa aparecer para ser visto.
