@@ -1,0 +1,12 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.outbox
+next-env.d.ts
+*.tsbuildinfo
+storybook-static
+.vercel
+# O produto pago nunca vai para o repositório: ele fica no banco.
+*.pdf

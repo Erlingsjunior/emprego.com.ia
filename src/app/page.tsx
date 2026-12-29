@@ -1,0 +1,17 @@
+import type { Metadata } from 'next'
+import { PAGINA } from '@/config'
+import { CapaVendas } from '@/templates/VendasTemplate'
+
+const titulo = 'Emprego com IA: LinkedIn no Automático'
+const descricao = 'Guia passo a passo do Erling Sriubas para montar um agente de IA que vigia os posts de recrutadores no LinkedIn e ajuda você a aplicar primeiro.'
+
+export const metadata: Metadata = {
+  title: titulo,
+  description: descricao,
+  alternates: { canonical: '/emprego' },
+  openGraph: { title: titulo, description: descricao, locale: 'pt_BR', type: 'website', images: ['/emprego/fissura-capa.webp'] },
+}
+
+export default function Page() {
+  return <CapaVendas {...PAGINA} />
+}
