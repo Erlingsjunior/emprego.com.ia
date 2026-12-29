@@ -115,7 +115,7 @@ export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCo
                 <span className="mt-1.5 inline-block whitespace-nowrap rounded-md bg-[var(--accent)] px-2 py-0.5 text-[var(--on-accent)]">Quem usa IA vai.</span>
               </p>
               <p className="mt-3">
-                <strong className="text-white">Erling Sriubas</strong>, tech lead, pioneiro de design system no Brasil.
+                <strong className="text-white">Erling Sriubas</strong>, tech lead, com experiência em design system.
               </p>
               <ItensEmLinha itens={['Bosch', 'Delta Energia', 'Unimed', '99']} />
               <ItensEmLinha forte itens={['React 8+', 'TypeScript 6+', 'Next 5+', 'Mobile 4+', '3 livros escritos', '3 aplicativos próprios', 'Chatbots de IA']} />

@@ -36,8 +36,8 @@ export function Conta({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
               ✓ <strong className="text-[var(--text)]">Prompt da enquete profunda</strong>: o Muse te entrevista, você responde bem e ele reajusta seu LinkedIn
               e seu currículo
             </li>
-            <li>✓ Prompts de LinkedIn, currículo por vaga, mensagens humanas e lista diária</li>
-            <li>✓ Checklist dos primeiros 30 minutos pra sair do zero ainda hoje</li>
+            <li>✓ Prompt Mestre, LinkedIn, currículo, mensagens e lista diária</li>
+            <li>✓ Checklist de ativação do agente em 30 minutos</li>
             <li>✓ Liberação automática após o Pix: o PDF chega no seu e-mail em instantes</li>
             <li>
               ✓ <strong className="text-[var(--text)]">Garantia de 7 dias</strong>: não serviu pra você, reembolso total

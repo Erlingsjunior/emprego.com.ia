@@ -12,7 +12,7 @@ export function Sistema({ linkCompleta }: Pick<VendasTemplateProps, 'linkComplet
             [
               '1',
               'Conecte o Muse às suas ferramentas',
-              'Passo a passo explicado, tela por tela, para ligar o Muse ao seu e-mail, WhatsApp e LinkedIn — com os limites certos: ele só age dentro do escopo que você definir. Você continua no comando.',
+              'Passo a passo para ligar o Muse ao seu LinkedIn e ao seu Gmail, com os limites certos: ele só age dentro do que você definir. Sem conexão, ele ainda monta a lista e os textos, e você envia.',
             ],
             [
               '2',
@@ -22,7 +22,7 @@ export function Sistema({ linkCompleta }: Pick<VendasTemplateProps, 'linkComplet
             [
               '3',
               'Solte o agente monitor',
-              'O coração do sistema: a cada 10 minutos ele varre posts novos, notificações e vagas, confere se combina com seu critério, evita duplicação e aplica na hora — e-mail, WhatsApp, LinkedIn ou botão da vaga. Enquanto você vive sua vida.',
+              'O coração do sistema: a cada 10 minutos ele varre posts novos, notificações e vagas, confere se combina com seu critério, evita duplicação e prepara a candidatura no canal que o post pede. Você escolhe: só rascunho, aprovado por você ou automático com limites.',
             ],
             [
               '4',
@@ -39,6 +39,10 @@ export function Sistema({ linkCompleta }: Pick<VendasTemplateProps, 'linkComplet
             </div>
           ))}
         </div>
+        <p className="mt-6 rounded-2xl border border-[#facc15]/50 bg-[#1c1905] p-5 leading-relaxed">
+          <strong className="text-[#facc15]">Antes de ligar, saiba:</strong> o LinkedIn não permite que programas de terceiros automatizem ações na conta e pode
+          restringir quem usa. O jeito mais seguro é deixar o agente achar, pontuar e escrever, e você clicar e enviar. O guia explica os dois caminhos.
+        </p>
         <div className="mt-10">
           <BotaoComprar href={linkCompleta}>QUERO MONTAR MEU AGENTE AGORA →</BotaoComprar>
         </div>

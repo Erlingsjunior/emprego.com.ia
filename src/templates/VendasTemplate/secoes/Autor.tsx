@@ -8,13 +8,13 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
       <div className="mx-auto max-w-5xl px-5 py-16">
         <h2 className={s.titulo}>QUEM É ERLING — os números que validam quem ensina</h2>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[var(--dim)]">
-          Não é guru de palco vendendo teoria. É quem há mais de uma década leva produto do desenvolvimento à produção — web, mobile, design system, chatbots de
+          Não é guru de palco vendendo teoria. É quem há cerca de 8 anos leva produto do desenvolvimento à produção — web, mobile, design system, chatbots de
           IA e produto digital próprio —, lidera time e usa o método deste guia na própria busca. O currículo, sem maquiagem:
         </p>
 
         <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
           {[
-            ['10+', 'anos de produção'],
+            ['8', 'anos de produção'],
             ['8+', 'anos de React'],
             ['6+', 'anos de TypeScript'],
             ['5+', 'anos de Next.js'],
@@ -61,9 +61,8 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
 
         <div className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-[var(--dim)]">
           <p>
-            <strong className="text-[var(--text)]">Erling Sriubas</strong> foi um dos primeiros a implementar{' '}
-            <strong className="text-[var(--text)]">design system no Brasil</strong> — quando isso ainda era conversa de conferência gringa, ele já estava
-            entregando. São <strong className="text-[var(--text)]">8+ anos de React, 6+ de TypeScript, 5+ de Next.js e 4+ de mobile</strong>, sempre levando
+            <strong className="text-[var(--text)]">Erling Sriubas</strong> programa desde 2018 e tem experiência com{' '}
+            <strong className="text-[var(--text)]">design system</strong>. São <strong className="text-[var(--text)]">8+ anos de React, 6+ de TypeScript, 5+ de Next.js e 4+ de mobile</strong>, sempre levando
             produto do desenvolvimento à produção. Hoje é pós-graduando em{' '}
             <strong className="text-[var(--text)]">Engenharia de IA Aplicada na Anhanguera</strong> e constrói na{' '}
             <strong className="text-[var(--text)]">T.I.Sunami</strong>, sua venture AI-first:{' '}
@@ -93,8 +92,7 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
           </p>
           <p>
             Este guia não nasceu de teoria. Nasceu da prática: o mesmo sistema descrito aqui é o que roda na busca dele — agente monitorando posts, aplicando
-            primeiro, currículo ajustado por vaga e lista organizada todo dia. Conhecimento testado na própria pele, empacotado passo a passo pra você montar o
-            seu em cerca de 30 minutos, sem precisar ser da área de tecnologia.
+            primeiro, currículo ajustado por vaga e lista organizada todo dia. Conhecimento testado na própria pele, empacotado passo a passo pra você montar o seu sem precisar ser da área de tecnologia.
           </p>
         </div>
         <div className="mt-10 rounded-3xl border border-[var(--accent)]/40 bg-[#101f0c] p-6 sm:p-8">
@@ -103,7 +101,7 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
             <div>
               <p className="font-black text-[var(--accent)]">1. Ele sabe como o outro lado contrata</p>
               <p className="mt-1.5 leading-relaxed text-[var(--dim)]">
-                Tech lead e coordenador frontend em Delta, Bosch, Unimed e 99: ele já esteve do lado de quem define padrão, revisa entrega e decide quem entra.
+                Já liderou frontend na Delta Energia e passou por Bosch, Unimed e 99: ele já esteve do lado de quem define padrão e revisa entrega.
                 O guia ensina você a aparecer do jeito que esse lado enxerga.
               </p>
             </div>
@@ -126,10 +124,10 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
 
         <div className="mt-8 flex flex-wrap gap-2.5">
           {[
-            '10+ anos de produção',
+            'Programa desde 2018',
             'React 8+ · TypeScript 6+ · Next 5+ · React Native 4+',
             'Tech lead / coordenador frontend',
-            'Design system pioneiro no Brasil',
+            'Experiência com design system',
             'Delta Energia · Bosch · Unimed · 99/Didi',
             '84 componentes em 16 dias (Unimed)',
             'Produtos do desenvolvimento à produção',
@@ -155,7 +153,7 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
             <ul className="mt-3 space-y-2.5 leading-relaxed text-[var(--dim)]">
               <li>✓ Você está em recolocação e sente que sempre chega tarde nas vagas</li>
               <li>✓ Quer usar IA de verdade a seu favor, não só pedir texto bonito</li>
-              <li>✓ Topa seguir um passo a passo de 30 minutos e deixar o agente trabalhar</li>
+              <li>✓ Topa reservar umas 2 horas pra montar tudo com calma</li>
               <li>✓ Quer enxergar seu avanço todo dia, sem depender de sorte</li>
             </ul>
           </div>

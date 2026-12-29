@@ -11,7 +11,7 @@ export function Fecho({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
         <BotaoComprar href={linkCompleta}>QUERO SER O PRIMEIRO A APLICAR →</BotaoComprar>
       </div>
       <p className="mx-auto mt-5 max-w-xl leading-relaxed text-[var(--dim)]">
-        Por menos que um lanche, seu agente passa a vigiar o LinkedIn a cada 10 minutos — e você tem 7 dias de garantia pra testar com o guia na mão.
+        Por menos que um lanche, você monta seu agente de vagas — e tem 7 dias de garantia pra testar com o guia na mão.
       </p>
       <p className="mt-3 text-sm font-bold text-[var(--accent)]">A partir de R$ 19,90 · Pix · liberação imediata · garantia de 7 dias</p>
     </section>

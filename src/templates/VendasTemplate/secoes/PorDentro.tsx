@@ -12,29 +12,29 @@ export function PorDentro() {
       <div className="mt-8 grid gap-5 lg:grid-cols-2">
         <article className="rounded-3xl bg-[#f4f8fc] p-6 text-[#12293f] shadow-[0_24px_60px_rgba(0,0,0,0.35)] sm:p-8">
           <p className="text-xs font-black tracking-widest text-[#0a66c2]">TRECHO REAL · CAPÍTULO 1</p>
-          <h3 className="mt-2 text-2xl font-black tracking-tight">O jogo mudou</h3>
+          <h3 className="mt-2 text-2xl font-black tracking-tight">Vaga boa mora em post de recrutador</h3>
+          <p className="mt-3 leading-relaxed">A aba Vagas é a vitrine. O feed é a porta dos fundos, onde a urgência aparece primeiro.</p>
           <p className="mt-3 leading-relaxed">
-            A vaga boa não mora mais só na aba Vagas. Ela nasce em post de recrutador no feed, recebe uma enxurrada de currículos em poucas horas e a triagem
-            fecha antes de você ver.
+            Cada post pede uma coisa: e-mail com assunto específico, link de inscrição, comentário, mensagem. Faça exatamente o que ele pede.
           </p>
           <p className="mt-3 leading-relaxed">
-            Quem aplica primeiro, aparece primeiro. Este guia monta um agente de IA que vigia o LinkedIn por você e aplica na velocidade que o mercado exige.
+            <strong>Regra de ouro:</strong> só considere uma vaga aberta depois de confirmar, na fonte original, que o botão ou link de candidatura está ativo.
+            Post antigo circulando não é vaga aberta.
           </p>
           <p className="mt-5 border-t border-[#d4e2ef] pt-3 text-sm font-semibold text-[#5f7d99]">Emprego com IA — LinkedIn no Automático · Erling Sriubas</p>
         </article>
         <article className="rounded-3xl border border-[var(--border)] bg-[#0a1c2e] p-6 sm:p-8">
           <p className="text-xs font-black tracking-widest text-[var(--accent)]">COMEÇO DO PROMPT · CAPÍTULO 4</p>
           <h3 className="mt-2 text-2xl font-black tracking-tight">O agente monitor</h3>
-          <pre className="mt-4 whitespace-pre-wrap break-words font-mono text-[13px] leading-relaxed text-[#c9def2]">{`Você é meu agente monitor de vagas no LinkedIn. Sua missão: eu ser um dos primeiros a aplicar. Velocidade decide.
+          <pre className="mt-4 whitespace-pre-wrap break-words font-mono text-[13px] leading-relaxed text-[#c9def2]">{`Você é meu agente monitor de vagas. Antes de cada varredura, releia meu arquivo dossie-profissional.md: cargo alvo, provas, ferramentas, piso, modelo e o que eu nunca aceito. Nunca invente nada sobre mim.
 
-O QUE MONITORAR (a cada 10 minutos, no horário comercial):
-- Posts novos de recrutadores no feed — não só a aba Vagas. Vaga boa mora em post.
-- Notificações, mensagens, convites aceitos e visualizações do meu perfil.
-- Vagas "Candidatura simplificada" novas.
+A CADA 10 MINUTOS, no horário que eu defini, varra:
+1. POSTS de recrutadores: pesquisa normal do LinkedIn, filtro "Posts", ordenado por mais recentes.
+2. NOTIFICAÇÕES: quem viu meu perfil, convites e alertas de vaga nova.
 
 …`}</pre>
           <p className="mt-4 leading-relaxed text-[var(--dim)]">
-            No guia, o prompt continua completo: buscas rotativas, seu critério, anti-duplicação e ação imediata. Na versão completa, ele já vem{' '}
+            No guia, o prompt continua completo: buscas rotativas, pontuação, anti-duplicação e travas anti-spam. A versão completa traz também um prompt de agente{' '}
             <strong className="text-[var(--text)]">preenchido com a sua carreira</strong>.
           </p>
         </article>
@@ -85,21 +85,22 @@ O QUE MONITORAR (a cada 10 minutos, no horário comercial):
             </span>
           ))}
         </div>
-        <pre className="mt-6 whitespace-pre-wrap break-words rounded-2xl bg-[#0a1c2e] p-4 font-mono text-[13px] leading-relaxed text-[#c9def2]">{`Você é meu entrevistador de carreira e meu editor de LinkedIn e currículo. Primeiro você me faz uma ENQUETE PROFUNDA; depois, com as minhas respostas, reajusta meu LinkedIn e meu currículo. Não pule a enquete: sem dados bons, o ajuste sai genérico — e genérico não é lido.
-
-Regras: um bloco de perguntas por vez, esperando minha resposta. Se eu responder vago, aprofunde: "me dê um número, um exemplo ou um antes e depois".
+        <pre className="mt-6 whitespace-pre-wrap break-words rounded-2xl bg-[#0a1c2e] p-4 font-mono text-[13px] leading-relaxed text-[#c9def2]">{`Você vai me entrevistar para montar meu dossiê profissional completo. Regras:
+- Faça as perguntas em 8 blocos, UM bloco por vez.
+- Espere minha resposta completa antes do próximo.
+- Se eu responder vago ("vendia bem", "ajudava no sistema"), peça número, prazo ou exemplo concreto.
+- Nunca invente nada sobre mim. Se eu não souber, registre "não informado" e siga.
 
 …`}</pre>
         <p className="mt-4 leading-relaxed text-[var(--dim)]">
-          No guia, o prompt continua completo: os 8 blocos da enquete, as regras da entrevista e o reajuste inteiro do LinkedIn e do currículo. Na versão
-          completa, ele já vem <strong className="text-[var(--text)]">preenchido com o que você responder no questionário</strong> — o Muse já começa a
+          No guia, o prompt continua completo: os 8 blocos da enquete e as regras da entrevista. A versão completa traz também uma enquete <strong className="text-[var(--text)]">preenchida com o que você responder no questionário</strong> — o Muse já começa a
           entrevista sabendo seu cargo, suas habilidades e sua pretensão.
         </p>
       </article>
       <div className="mt-8 grid gap-4 sm:grid-cols-3">
         {[
-          ['7 capítulos + bônus', 'Do zero ao agente rodando, com checklist dos primeiros 30 minutos pra começar hoje.'],
-          ['6 prompts copiáveis', 'Enquete profunda, LinkedIn, agente monitor, currículo, mensagens e lista diária. Copiou, colou, funcionou.'],
+          ['49 páginas, 6 capítulos', 'Do zero ao agente rodando, com checklist de ativação em 30 minutos e plano de 7 dias.'],
+          ['6 prompts copiáveis', 'Enquete profunda, Prompt Mestre, LinkedIn, currículo, agente monitor e lista diária. Mais uma biblioteca para o dia a dia.'],
           ['Entrega imediata', 'Pagou no Pix, o PDF chega no seu e-mail em instantes. Sem esperar aprovação manual.'],
         ].map(([title, body]) => (
           <div key={title} className="rounded-2xl bg-[var(--surface)] p-5">

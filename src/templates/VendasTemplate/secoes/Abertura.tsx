@@ -14,8 +14,7 @@ export function Abertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkComple
             Dá pra virar esse jogo por <span className="text-[var(--accent)]">R$ 19,90.</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-[var(--dim)]">
-            Um guia passo a passo pra você montar, em cerca de 30 minutos, seu agente de IA no Muse: ele vigia o LinkedIn a cada 10 minutos, detecta o post do
-            recrutador e <strong className="text-[var(--text)]">aplica primeiro, por você</strong> — com currículo ajustado pra vaga. Sem programar. Sem ficar
+            Um guia de 49 páginas pra você montar seu agente de IA no Muse: ele procura vagas nos posts de recrutadores a cada 10 minutos, no horário comercial, e <strong className="text-[var(--text)]">deixa sua candidatura pronta</strong> — com currículo ajustado pra vaga. Sem programar. Sem ficar
             grudado no celular. Sem depender da sorte de abrir o aplicativo na hora certa.
           </p>
 
@@ -36,8 +35,8 @@ export function Abertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkComple
             <BotaoComprar href={linkCompleta}>QUERO SER O PRIMEIRO A APLICAR →</BotaoComprar>
             <p className="mt-3 text-sm font-bold text-[var(--accent)]">Pix rápido · liberação imediata · garantia de 7 dias</p>
             <p className="mt-5 max-w-xl leading-relaxed text-[var(--dim)]">
-              Quem ensina: <strong className="text-[var(--text)]">Erling Sriubas</strong> — tech lead com 10+ anos levando produto do desenvolvimento à produção
-              (React 8+ · TypeScript 6+ · Next 5+ · Mobile 4+), pioneiro de design system no Brasil, Bosch · Delta Energia · Unimed · 99. Tem 3 aplicativos
+              Quem ensina: <strong className="text-[var(--text)]">Erling Sriubas</strong> — tech lead com cerca de 8 anos levando produto do desenvolvimento à produção
+              (React 8+ · TypeScript 6+ · Next 5+ · Mobile 4+), experiência com design system, passagem por Bosch · Delta Energia · Unimed · 99. Tem 3 aplicativos
               próprios, constrói chatbots de IA e escreveu 3 livros, incluindo <em>Fissura</em> e o Tratado da Consciência Real. O sistema abaixo é o mesmo que
               roda na busca dele.
             </p>

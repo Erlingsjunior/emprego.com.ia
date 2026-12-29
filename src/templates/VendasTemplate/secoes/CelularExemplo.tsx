@@ -20,10 +20,10 @@ export function CelularExemplo() {
             <p className="mt-1 text-sm leading-snug text-[var(--dim)]">Cargo, modelo e pretensão dentro do seu critério. Sem duplicação.</p>
           </div>
           <div className="rounded-xl border border-[var(--accent)]/50 bg-[#16290f] p-3">
-            <p className="text-[11px] font-bold text-[var(--accent)]">09:04 · APLICAÇÃO ENVIADA ✓</p>
-            <p className="mt-1 text-sm font-semibold leading-snug">Currículo ajustado pra vaga + comentário no post. Você entrou na frente da fila.</p>
+            <p className="text-[11px] font-bold text-[var(--accent)]">09:04 · CANDIDATURA PRONTA ✓</p>
+            <p className="mt-1 text-sm font-semibold leading-snug">Currículo ajustado pra vaga e e-mail escrito. É só conferir e enviar.</p>
           </div>
-          <p className="pt-1 text-center text-[11px] text-[var(--dim)]">Você já aplicou. A maioria ainda nem abriu o LinkedIn.</p>
+          <p className="pt-1 text-center text-[11px] text-[var(--dim)]">Exemplo ilustrativo.</p>
         </div>
       </div>
     </div>

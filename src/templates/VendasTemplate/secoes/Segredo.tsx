@@ -22,9 +22,9 @@ export function Segredo() {
         <div className="rounded-2xl border-2 border-[var(--accent)] bg-[#101f0c] p-6">
           <h3 className="text-lg font-black text-[var(--accent)]">Com o sistema do guia (a frente da fila)</h3>
           <ul className="mt-4 space-y-3 leading-relaxed">
-            <li>✓ Posts de recrutadores vigiados a cada 10 minutos, sem você olhar</li>
+            <li>✓ Posts de recrutadores vigiados a cada 10 minutos, no horário comercial</li>
             <li>✓ Currículo ajustado para cada vaga, na sua voz, sem inventar nada</li>
-            <li>✓ Aplicação minutos depois do post, pelo canal que o recrutador pede</li>
+            <li>✓ Candidatura pronta logo depois do post, no canal que o recrutador pede</li>
             <li>✓ Lista diária às 21h: enviadas, avanços e o que só você pode fazer</li>
           </ul>
         </div>

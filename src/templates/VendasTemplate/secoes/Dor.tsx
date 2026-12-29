@@ -20,7 +20,7 @@ export function Dor() {
         </div>
         <p className="mt-8 max-w-3xl text-lg leading-relaxed">
           Não é falta de experiência — é falta de presença na hora certa. Nenhum humano vigia o LinkedIn a cada 10 minutos, o dia inteiro, e ainda aplica com
-          currículo sob medida. <strong>Um agente de IA consegue. E é esse trabalho que o guia transfere pra ele</strong>, pra você gastar energia onde importa:
+          currículo sob medida. <strong>Um agente de IA ajuda. E é esse trabalho pesado que o guia passa pra ele</strong>, pra você gastar energia onde importa:
           na entrevista.
         </p>
       </div>

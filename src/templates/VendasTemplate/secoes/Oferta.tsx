@@ -26,7 +26,7 @@ export function Oferta({ linkCompleta, linkNormal }: Pick<VendasTemplateProps, '
             <li>✓ Prompt do agente monitor de posts de recrutadores</li>
             <li>✓ Prompts de currículo por vaga e mensagens humanas</li>
             <li>✓ Modelo da lista diária das 21h</li>
-            <li>✓ Bônus: checklist dos primeiros 30 minutos</li>
+            <li>✓ Bônus: checklist de ativação em 30 minutos</li>
             <li>✓ Garantia de 7 dias com reembolso total</li>
           </ul>
           <a href={linkNormal} className="mt-8 block w-full text-center rounded-2xl bg-[#166534] px-6 py-4 text-lg font-black text-white active:scale-[0.98]">
@@ -48,8 +48,8 @@ export function Oferta({ linkCompleta, linkNormal }: Pick<VendasTemplateProps, '
               ✓ <strong>Os 6 prompts já preenchidos pra você:</strong> responda algumas perguntas sobre sua carreira e o que você busca
             </li>
             <li>✓ Eles saem com seu cargo, habilidades, pretensão e critério — prontos pra colar no Muse e soltar o agente</li>
-            <li>✓ Zero adaptação manual, zero campo em branco, zero erro de modelo</li>
-            <li>✓ Bônus: checklist dos primeiros 30 minutos + garantia de 7 dias</li>
+            <li>✓ Zero adaptação manual, zero campo em branco</li>
+            <li>✓ Bônus: checklist de ativação em 30 minutos + garantia de 7 dias</li>
           </ul>
           <a
             href={linkCompleta}

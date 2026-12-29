@@ -6,7 +6,7 @@ export function CapaProva() {
       <div className="grid gap-4 sm:grid-cols-3">
         {[
           ['09:02', 'Post detectado', 'O recrutador posta a vaga no feed. Seu agente enxerga em minutos — você não precisa estar olhando.'],
-          ['09:04', 'Aplicação enviada', 'Currículo sob medida, pelo canal que o post pede. Você na frente da fila, não no fim dela.'],
+          ['09:04', 'Candidatura pronta', 'Currículo sob medida, no canal que o post pede. É só você conferir e enviar.'],
           ['21:00', 'Lista do dia', 'Enviadas, avanços e o que só você pode fazer. Um minuto pra saber exatamente onde você está.'],
         ].map(([time, title, body]) => (
           <div key={time} className="rounded-2xl bg-[var(--surface)] p-5">
