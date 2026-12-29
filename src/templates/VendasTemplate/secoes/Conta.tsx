@@ -2,7 +2,7 @@ import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function Conta({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function Conta({ linkNormal }: Pick<VendasTemplateProps, 'linkNormal'>) {
   return (
     <section className="border-y border-[var(--accent)]/40 bg-[#0c1a08]">
       <div className="mx-auto max-w-5xl px-5 py-16">
@@ -48,7 +48,7 @@ export function Conta({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
             dos dois riscos você prefere correr?
           </p>
           <div className="mt-6">
-            <BotaoComprar href={linkCompleta}>POR R$ 19,90, QUERO O MEU →</BotaoComprar>
+            <BotaoComprar href={linkNormal}>POR R$ 19,90, QUERO O MEU →</BotaoComprar>
           </div>
         </div>
       </div>

@@ -46,7 +46,7 @@ export function VendasTemplate(props: VendasTemplateProps) {
         <Conteudo linkCompleta={props.linkCompleta} />
         <PorDentro linkCompleta={props.linkCompleta} />
         <Autor linkCompleta={props.linkCompleta} />
-        <Conta linkCompleta={props.linkCompleta} />
+        <Conta linkNormal={props.linkNormal} />
         <Oferta linkCompleta={props.linkCompleta} linkNormal={props.linkNormal} />
         <Perguntas />
         <Fecho linkCompleta={props.linkCompleta} />
