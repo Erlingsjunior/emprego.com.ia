@@ -1,15 +1,16 @@
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
+import { Preco } from './Preco'
 
-export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section id="autor" className="scroll-mt-6 border-y border-[var(--border)] bg-[var(--surface)]">
       <div className="mx-auto max-w-5xl px-5 py-16">
         <h2 className={s.titulo}>QUEM É ERLING — os números que validam quem ensina</h2>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-[var(--dim)]">
           Não é guru de palco vendendo teoria. É quem há cerca de 8 anos leva produto do desenvolvimento à produção — web, mobile, design system, chatbots de
-          IA e produto digital próprio —, lidera time e usa o método deste guia na própria busca. O currículo, sem maquiagem:
+          IA e produto digital próprio —, já liderou time e montou o sistema deste guia. O currículo, sem maquiagem:
         </p>
 
         <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
@@ -77,7 +78,7 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
             lê, como a automação entra e onde você precisa aparecer para ser visto.
           </p>
           <p>
-            Este guia não nasceu de teoria. Nasceu da prática: o mesmo sistema descrito aqui é o que roda na busca dele — agente monitorando posts, aplicando
+            Este guia não nasceu de teoria. Nasceu da prática: o sistema descrito aqui foi ele quem montou — agente monitorando posts, aplicando
             primeiro, currículo ajustado por vaga e lista organizada todo dia. Conhecimento testado na própria pele, empacotado passo a passo pra você montar o seu sem precisar ser da área de tecnologia.
           </p>
         </div>
@@ -99,9 +100,9 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
               </p>
             </div>
             <div>
-              <p className="font-black text-[var(--accent)]">3. O método foi testado nele</p>
+              <p className="font-black text-[var(--accent)]">3. Ele montou o método</p>
               <p className="mt-1.5 leading-relaxed text-[var(--dim)]">
-                O sistema do guia roda na busca do próprio Erling: monitorar post de recrutador, aplicar primeiro, currículo por vaga, lista diária. Você não
+                O sistema do guia foi montado pelo próprio Erling: monitorar post de recrutador, aplicar primeiro, currículo por vaga, lista diária. Você não
                 compra teoria — compra o passo a passo do que já funciona.
               </p>
             </div>
@@ -130,8 +131,8 @@ export function Autor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'
           ))}
         </div>
         <div className="mt-10">
-          <BotaoComprar href={linkCompleta}>QUERO APRENDER COM QUEM FAZ →</BotaoComprar>
-          <p className="mt-3 text-sm font-semibold text-[var(--dim)]">A partir de R$ 19,90 · Pix · liberação imediata · garantia de 7 dias</p>
+          <BotaoComprar href={linkCompra}>QUERO APRENDER COM QUEM FAZ →</BotaoComprar>
+          <p className="mt-3 text-sm font-semibold text-[var(--dim)]"><Preco /> · Pix · liberação imediata · garantia de 7 dias</p>
         </div>
         <div className="mt-10 grid gap-4 sm:grid-cols-2">
           <div className="rounded-2xl bg-[#0a1c2e] p-6">

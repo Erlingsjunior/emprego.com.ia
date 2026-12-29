@@ -2,7 +2,7 @@ import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function Segredo({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function Segredo({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section className="mx-auto max-w-5xl px-5 py-16">
       <h2 className={s.titulo}>O segredo: a vaga boa não está onde você procura</h2>
@@ -32,7 +32,7 @@ export function Segredo({ linkCompleta }: Pick<VendasTemplateProps, 'linkComplet
         </div>
       </div>
       <div className="mt-10">
-        <BotaoComprar href={linkCompleta}>CHEGOU MINHA HORA DE SER O PRIMEIRO →</BotaoComprar>
+        <BotaoComprar href={linkCompra}>CHEGOU MINHA HORA DE SER O PRIMEIRO →</BotaoComprar>
       </div>
     </section>
   )

@@ -9,7 +9,7 @@ export function Perguntas() {
           {[
             [
               'Preciso saber programar?',
-              'Não — e essa é a graça. O guia é passo a passo explicado, em linguagem simples, com prompts prontos para copiar e colar. Na versão completa, os prompts já vêm preenchidos com as suas respostas: você só cola no Muse e solta o agente.',
+              'Não — e essa é a graça. O guia é passo a passo explicado, em linguagem simples, com prompts prontos para copiar e colar. Os prompts já vêm preenchidos com as suas respostas: você só cola no Muse e solta o agente.',
             ],
             [
               'Funciona pra minha área, mesmo fora de tecnologia?',
@@ -33,7 +33,7 @@ export function Perguntas() {
             ],
             [
               'Como recebo depois de pagar?',
-              'No seu e-mail, em instantes. O Pix é confirmado sozinho e o link para baixar o PDF chega logo depois. Na versão completa, pelo mesmo link você responde o questionário e baixa seus prompts personalizados na hora.',
+              'No seu e-mail, em instantes. O Pix é confirmado sozinho e o link para baixar o PDF chega logo depois. Pelo mesmo link você responde o questionário e baixa seus prompts personalizados na hora.',
             ],
             [
               'E se eu não gostar?',
@@ -48,8 +48,8 @@ export function Perguntas() {
               'É exatamente pra isso que existe o prompt da enquete profunda, o primeiro do sistema. Você cola no Muse e ele te entrevista em 8 blocos — objetivo, trajetória com datas, entregas com números, ferramentas e anos, provas, formação, diferencial e lacunas. Você responde bem, com número e exemplo, e ele monta seu dossiê e reajusta seu LinkedIn campo por campo e seu currículo base, mostrando antes e depois e só aplicando com seu ok. Sem inventar nada: o que você não tem, ele registra como lacuna e te mostra como compensar.',
             ],
             [
-              'Qual a diferença da versão completa?',
-              'Por +R$ 4,99 — menos que um café — em vez de adaptar os prompts do guia na mão, você responde algumas perguntas e o sistema gera os 6 prompts já preenchidos com sua carreira, cargo alvo, habilidades e pretensão — inclusive o da enquete profunda, que já começa sabendo quem você é. É a versão pra quem quer copiar e colar.',
+              'Como funciona o preço com relógio?',
+              'Quando você entra no site pela primeira vez, começa um relógio de 25 minutos. Comprando dentro dele, você paga R$ 24,90. Depois, o preço é R$ 29,90. O produto é o mesmo: o guia em PDF e os 6 prompts preenchidos com a sua carreira.',
             ],
           ].map(([q, a]) => (
             <details key={q} className="rounded-2xl bg-[#0a1c2e] px-5 py-4">

@@ -1,17 +1,16 @@
 import { readdirSync, readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
-import { PAGINA } from '@/config'
+import { PAGINA, PRECO } from '@/config'
 
 const pasta = 'src/templates/VendasTemplate/secoes'
 const texto = readdirSync(pasta).map((f) => readFileSync(`${pasta}/${f}`, 'utf8')).join('\n')
 
-it('os botões levam ao pagamento de cada versão', () => {
-  expect(PAGINA.linkNormal).toMatch(/^https:\/\/.+\/comprar\/emprego-com-ia$/)
-  expect(PAGINA.linkCompleta).toBe(`${PAGINA.linkNormal}?versao=completa`)
-})
+it('os botões levam ao pagamento', () => expect(PAGINA.linkCompra).toMatch(/^https:\/\/.+\/comprar\/emprego-com-ia$/))
 it('só anuncia os dois preços cadastrados no QIAO', () => {
+  expect(PRECO).toEqual({ cheio: 'R$ 29,90', rapido: 'R$ 24,90' })
   const precos = new Set([...texto.matchAll(/R\$\s?(\d+,\d{2})/g)].map((m) => m[1]))
-  expect([...precos].sort()).toEqual(['0,66', '19,90', '24,89', '4,99'])
+  expect([...precos].sort()).toEqual(['24,90', '29,90'])
+  expect(texto).not.toMatch(/versão completa|versão normal/i)
 })
 it('não sobrou nada do modo de teste', () => expect(texto).not.toMatch(/modo de teste|simulad|gravando este vídeo/i))
 it('promete só o que o guia de 49 páginas entrega', () => {

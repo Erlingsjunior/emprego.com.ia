@@ -13,6 +13,7 @@ import { Navegacao } from './secoes/Navegacao'
 import { Oferta } from './secoes/Oferta'
 import { Perguntas } from './secoes/Perguntas'
 import { PorDentro } from './secoes/PorDentro'
+import { Relogio } from './secoes/Relogio'
 import { Rodape } from './secoes/Rodape'
 import { SecaoVideo } from './secoes/SecaoVideo'
 import { Segredo } from './secoes/Segredo'
@@ -22,8 +23,9 @@ import { Sistema } from './secoes/Sistema'
 export function CapaVendas(props: VendasTemplateProps) {
   return (
     <div className={s.tela}>
+      <Relogio />
       <main>
-        <CapaAbertura linkCompleta={props.linkCompleta} />
+        <CapaAbertura linkCompra={props.linkCompra} />
         <CapaProva />
       </main>
       <Rodape />
@@ -36,23 +38,24 @@ export function CapaVendas(props: VendasTemplateProps) {
 export function VendasTemplate(props: VendasTemplateProps) {
   return (
     <div className={s.tela}>
-      <Navegacao linkCompleta={props.linkCompleta} />
+      <Relogio />
+      <Navegacao linkCompra={props.linkCompra} />
       <main>
-        <Abertura linkCompleta={props.linkCompleta} />
-        <SecaoVideo linkCompleta={props.linkCompleta} />
-        <Dor linkCompleta={props.linkCompleta} />
-        <Segredo linkCompleta={props.linkCompleta} />
-        <Sistema linkCompleta={props.linkCompleta} />
-        <Conteudo linkCompleta={props.linkCompleta} />
-        <PorDentro linkCompleta={props.linkCompleta} />
-        <Autor linkCompleta={props.linkCompleta} />
-        <Conta linkNormal={props.linkNormal} />
-        <Oferta linkCompleta={props.linkCompleta} linkNormal={props.linkNormal} />
+        <Abertura linkCompra={props.linkCompra} />
+        <SecaoVideo linkCompra={props.linkCompra} />
+        <Dor linkCompra={props.linkCompra} />
+        <Segredo linkCompra={props.linkCompra} />
+        <Sistema linkCompra={props.linkCompra} />
+        <Conteudo linkCompra={props.linkCompra} />
+        <PorDentro linkCompra={props.linkCompra} />
+        <Autor linkCompra={props.linkCompra} />
+        <Conta linkCompra={props.linkCompra} />
+        <Oferta linkCompra={props.linkCompra} />
         <Perguntas />
-        <Fecho linkCompleta={props.linkCompleta} />
+        <Fecho linkCompra={props.linkCompra} />
       </main>
       <Rodape />
-      <BarraDeCompra href={props.linkCompleta} rotulo="QUERO APLICAR PRIMEIRO →" />
+      <BarraDeCompra href={props.linkCompra} rotulo="QUERO APLICAR PRIMEIRO →" />
     </div>
   )
 }

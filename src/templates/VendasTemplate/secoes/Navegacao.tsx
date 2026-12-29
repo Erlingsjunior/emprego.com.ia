@@ -1,6 +1,7 @@
 import type { VendasTemplateProps } from '../VendasTemplate.types'
+import { Preco } from './Preco'
 
-export function Navegacao({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function Navegacao({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <div className="mx-auto max-w-5xl px-5 pt-5">
       <div className="flex items-center justify-between gap-3">
@@ -8,10 +9,10 @@ export function Navegacao({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompl
           ← Voltar
         </a>
         <a
-          href={linkCompleta}
+          href={linkCompra}
           className="shrink-0 rounded-full bg-[var(--accent)] px-4 py-2 text-sm font-black text-[var(--on-accent)] active:scale-[0.97] inline-flex min-h-11 items-center"
         >
-          Quero o guia · R$ 24,89
+          <span>Quero · <Preco /></span>
         </a>
       </div>
       <nav aria-label="Nesta página" className="mt-4 flex flex-wrap gap-2">

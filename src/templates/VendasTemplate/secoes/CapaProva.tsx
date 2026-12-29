@@ -1,4 +1,5 @@
 import { BotaoComprar } from './BotaoComprar'
+import { Preco } from './Preco'
 
 export function CapaProva() {
   return (
@@ -22,10 +23,7 @@ export function CapaProva() {
         <div className="mt-5 grid gap-3 font-semibold text-[var(--dim)] sm:grid-cols-2">
           <p>📖 Prévia real do guia, do agente monitor e da enquete profunda que reajusta seu LinkedIn e currículo</p>
           <p>🧠 Quem é o Erling: anos de stack, empresas, 3 apps próprios e chatbots de IA</p>
-          <p>
-            📚 Os 3 livros dele, incluindo <em>Fissura</em> e o Tratado
-          </p>
-          <p>💸 Preço fechado: R$ 19,90 ou R$ 24,89, Pix e garantia de 7 dias</p>
+          <p>💸 Preço: <Preco />, Pix e garantia de 7 dias</p>
           <p>❓ Suas objeções respondidas, sem rodeio</p>
         </div>
         <div className="mt-7">

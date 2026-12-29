@@ -2,6 +2,7 @@ import Image from 'next/image'
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { ArteDaCapa } from './ArteDaCapa'
+import { Preco } from './Preco'
 
 /** Cada item fica inteiro na linha: o texto quebra só entre um e outro. */
 function ItensEmLinha({ itens, forte = false }: { itens: string[]; forte?: boolean }) {
@@ -14,7 +15,7 @@ function ItensEmLinha({ itens, forte = false }: { itens: string[]; forte?: boole
   )
 }
 
-export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function CapaAbertura({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section className="relative overflow-hidden">
       <Image
@@ -96,10 +97,10 @@ export function CapaAbertura({ linkCompleta }: Pick<VendasTemplateProps, 'linkCo
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <BotaoComprar href="/emprego/guia">QUERO SAIR DO FIM DA FILA →</BotaoComprar>
               <a
-                href={linkCompleta}
+                href={linkCompra}
                 className="block w-full text-center rounded-2xl border-2 border-[var(--accent)] bg-black/35 px-6 py-4 text-lg font-black text-[var(--accent)] backdrop-blur transition active:scale-[0.98] sm:w-auto sm:px-8"
               >
-                Já decidi · quero por R$ 24,89
+                Já decidi · quero por <Preco />
               </a>
             </div>
             <p className="mt-4 text-sm font-semibold text-[#9db8d2]">

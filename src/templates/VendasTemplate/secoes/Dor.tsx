@@ -2,7 +2,7 @@ import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function Dor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function Dor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section className="border-y border-[var(--border)] bg-[var(--surface)]">
       <div className="mx-auto max-w-5xl px-5 py-16">
@@ -26,7 +26,7 @@ export function Dor({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>)
           na entrevista.
         </p>
         <div className="mt-10">
-          <BotaoComprar href={linkCompleta}>QUERO SUBIR NA FILA →</BotaoComprar>
+          <BotaoComprar href={linkCompra}>QUERO SUBIR NA FILA →</BotaoComprar>
         </div>
       </div>
     </section>

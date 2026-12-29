@@ -1,8 +1,9 @@
 import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
+import { Preco } from './Preco'
 
-export function Conta({ linkNormal }: Pick<VendasTemplateProps, 'linkNormal'>) {
+export function Conta({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section className="border-y border-[var(--accent)]/40 bg-[#0c1a08]">
       <div className="mx-auto max-w-5xl px-5 py-16">
@@ -13,9 +14,9 @@ export function Conta({ linkNormal }: Pick<VendasTemplateProps, 'linkNormal'>) {
         </p>
         <div className="mt-10 grid gap-4 sm:grid-cols-3">
           {[
-            ['R$ 0,66 por dia', 'É o guia de R$ 19,90 dividido por 30 dias de agente vigiando o LinkedIn por você, a cada 10 minutos.'],
+            ['Menos de R$ 1 por dia', 'É o preço dividido por 30 dias de agente vigiando o LinkedIn por você, a cada 10 minutos.'],
             ['1 vaga vista a tempo', 'Se o sistema te colocar na frente da fila uma única vez, numa vaga do seu salário, ele se pagou centenas de vezes.'],
-            ['+ R$ 4,99 e pronto', 'Na versão completa os prompts já vêm preenchidos com sua carreira. Você não adapta nada: copia, cola e solta o agente.'],
+            ['Já vem pronto', 'Os prompts já vêm preenchidos com sua carreira. Você não adapta nada: copia, cola e solta o agente.'],
           ].map(([title, body]) => (
             <div key={title} className="rounded-2xl bg-[#101f0c] p-6">
               <h3 className="text-2xl font-black text-[var(--accent)]">{title}</h3>
@@ -44,11 +45,11 @@ export function Conta({ linkNormal }: Pick<VendasTemplateProps, 'linkNormal'>) {
             </li>
           </ul>
           <p className="mt-5 leading-relaxed">
-            O risco de testar é R$ 19,90 — com garantia de reembolso. <strong>O risco de não testar é continuar no fim da fila, vaga após vaga.</strong> Qual
+            O risco de testar é <Preco /> — com garantia de reembolso. <strong>O risco de não testar é continuar no fim da fila, vaga após vaga.</strong> Qual
             dos dois riscos você prefere correr?
           </p>
           <div className="mt-6">
-            <BotaoComprar href={linkNormal}>POR R$ 19,90, QUERO O MEU →</BotaoComprar>
+            <BotaoComprar href={linkCompra}>POR <Preco />, QUERO O MEU →</BotaoComprar>
           </div>
         </div>
       </div>

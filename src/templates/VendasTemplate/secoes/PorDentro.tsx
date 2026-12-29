@@ -2,7 +2,7 @@ import type { VendasTemplateProps } from '../VendasTemplate.types'
 import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function PorDentro({ linkCompleta }: Pick<VendasTemplateProps, 'linkCompleta'>) {
+export function PorDentro({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
   return (
     <section id="por-dentro" className="mx-auto max-w-5xl scroll-mt-6 px-5 pb-16">
       <h2 className={s.titulo}>Veja por dentro antes de comprar</h2>
@@ -36,7 +36,7 @@ A CADA 10 MINUTOS, no horário que eu defini, varra:
 
 …`}</pre>
           <p className="mt-4 leading-relaxed text-[var(--dim)]">
-            No guia, o prompt continua completo: buscas rotativas, pontuação, anti-duplicação e travas anti-spam. A versão completa traz também um prompt de agente{' '}
+            No guia, o prompt continua completo: buscas rotativas, pontuação, anti-duplicação e travas anti-spam. Você recebe também um prompt de agente{' '}
             <strong className="text-[var(--text)]">preenchido com a sua carreira</strong>.
           </p>
         </article>
@@ -95,7 +95,7 @@ A CADA 10 MINUTOS, no horário que eu defini, varra:
 
 …`}</pre>
         <p className="mt-4 leading-relaxed text-[var(--dim)]">
-          No guia, o prompt continua completo: os 8 blocos da enquete e as regras da entrevista. A versão completa traz também uma enquete <strong className="text-[var(--text)]">preenchida com o que você responder no questionário</strong> — o Muse já começa a
+          No guia, o prompt continua completo: os 8 blocos da enquete e as regras da entrevista. Você recebe também uma enquete <strong className="text-[var(--text)]">preenchida com o que você responder no questionário</strong> — o Muse já começa a
           entrevista sabendo seu cargo, suas habilidades e sua pretensão.
         </p>
       </article>
@@ -112,7 +112,7 @@ A CADA 10 MINUTOS, no horário que eu defini, varra:
         ))}
       </div>
       <div className="mt-10">
-        <BotaoComprar href={linkCompleta}>QUERO SUBIR NA FILA →</BotaoComprar>
+        <BotaoComprar href={linkCompra}>QUERO SUBIR NA FILA →</BotaoComprar>
       </div>
     </section>
   )

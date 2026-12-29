@@ -1,3 +1,5 @@
+import { Preco } from './Preco'
+
 /** Fica no pé da tela do celular. */
 export function BarraDeCompra({ href, rotulo }: { href: string; rotulo: string }) {
   return (
@@ -7,7 +9,7 @@ export function BarraDeCompra({ href, rotulo }: { href: string; rotulo: string }
         <div className="flex items-center gap-3">
           <div className="shrink-0">
             <p className="text-xs font-bold text-[var(--dim)]">Guia + prompts</p>
-            <p className="text-lg leading-none font-black">R$ 24,89</p>
+            <p className="text-lg leading-none font-black"><Preco /></p>
           </div>
           <a href={href} className="flex-1 rounded-xl bg-[var(--accent)] px-3 py-3.5 text-center font-black text-[var(--on-accent)] active:scale-[0.98]">
             {rotulo}
