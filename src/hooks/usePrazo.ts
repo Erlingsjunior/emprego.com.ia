@@ -17,7 +17,7 @@ async function ligar() {
     location.replace(`${QIAO}${location.pathname}${location.search}${location.hash}`)
     return
   }
-  const r = await fetch('/api/prazo', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ produto: PRODUTO }) }).catch(() => null)
+  const r = await fetch('/api/prazo', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ produto: PRODUTO, veio: document.referrer }) }).catch(() => null)
   const dados: unknown = r?.ok ? await r.json().catch(() => null) : null
   const ms = dados && typeof dados === 'object' && 'restaMs' in dados ? Number(dados.restaMs) : 0
   if (!(ms > 0)) {
