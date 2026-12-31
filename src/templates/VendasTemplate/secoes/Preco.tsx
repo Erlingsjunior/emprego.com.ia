@@ -31,7 +31,7 @@ export function ExplicacaoDoPreco() {
   const promocao = usePromocao()
   return (
     <>
-      {promocao && `Agora vale a ${promocao.nome}: ${promocao.preco} no Pix ou no cartão, ${promocao.prazo}. O relógio mostra quanto falta para ela acabar. Fora da promoção, funciona assim: `}
+      {promocao && `Agora vale a ${promocao.nome}: ${promocao.preco} no Pix ou no cartão, ${promocao.prazo}. Fora da promoção, funciona assim: `}
       Quando você entra no site pela primeira vez, começa um relógio de 20 minutos. Dentro dele, você paga {PRECO.rapido} no Pix ou no cartão. Depois, continua {PRECO.rapido} no Pix, e no
       cartão passa a {PRECO.cheio}. O produto é o mesmo: o guia em PDF e os 6 prompts preenchidos com a sua carreira.
     </>
