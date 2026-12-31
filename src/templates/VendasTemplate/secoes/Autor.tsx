@@ -13,7 +13,7 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
           IA e produto digital próprio —, já liderou time e montou o sistema deste guia. O currículo, sem maquiagem:
         </p>
 
-        <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
+        <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
           {[
             ['8+', 'anos de produção'],
             ['8+', 'anos de React'],
@@ -63,9 +63,7 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
 
         <div className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-[var(--dim)]">
           <p>
-            <strong className="text-[var(--text)]">Erling Sriubas</strong> programa desde 2018 e tem experiência com{' '}
-            <strong className="text-[var(--text)]">design system</strong>. São <strong className="text-[var(--text)]">8+ anos de React, TypeScript, Next.js e React Native</strong>, sempre levando
-            produto do desenvolvimento à produção. Hoje é pós-graduando em{' '}
+            <strong className="text-[var(--text)]">Erling Sriubas</strong> programa desde 2018. Hoje é pós-graduando em{' '}
             <strong className="text-[var(--text)]">Engenharia de IA Aplicada na Anhanguera</strong> e constrói na{' '}
             <strong className="text-[var(--text)]">T.I.Sunami</strong>, sua venture AI-first:{' '}
             <strong className="text-[var(--text)]">3 aplicativos próprios</strong> — <strong className="text-[var(--text)]">Boraí</strong> (concierge premium
@@ -73,63 +71,6 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
             <strong className="text-[var(--text)]">Karmika</strong> — além do <strong className="text-[var(--text)]">BotAí</strong>, de chatbots de IA. Também
             faz jogos e já escreveu <strong className="text-[var(--text)]">3 livros</strong>.
           </p>
-          <p>
-            É esse <strong className="text-[var(--text)]">conhecimento digital completo</strong> — código, design system, mobile, IA, chatbots, produto próprio,
-            livro e conteúdo — que está por trás do guia. Quem já construiu o produto inteiro enxerga o mercado inteiro: como a vaga nasce, como o recrutador
-            lê, como a automação entra e onde você precisa aparecer para ser visto.
-          </p>
-          <p>
-            Este guia não nasceu de teoria. Nasceu da prática: o sistema descrito aqui foi ele quem montou — agente monitorando posts, aplicando
-            primeiro, currículo ajustado por vaga e lista organizada todo dia. Conhecimento testado na própria pele, empacotado passo a passo pra você montar o seu sem precisar ser da área de tecnologia.
-          </p>
-        </div>
-        <div className="mt-10 rounded-3xl border border-[var(--accent)]/40 bg-[#101f0c] p-6 sm:p-8">
-          <h3 className="text-2xl font-black tracking-tight">Por que esse histórico valida ensinar IA + mercado</h3>
-          <div className="mt-5 grid gap-5 sm:grid-cols-3">
-            <div>
-              <p className="font-black text-[var(--accent)]">1. Ele sabe como o outro lado contrata</p>
-              <p className="mt-1.5 leading-relaxed text-[var(--dim)]">
-                Já liderou frontend na Delta Energia e passou por Bosch, Unimed e 99: ele já esteve do lado de quem define padrão e revisa entrega.
-                O guia ensina você a aparecer do jeito que esse lado enxerga.
-              </p>
-            </div>
-            <div>
-              <p className="font-black text-[var(--accent)]">2. Ele constrói com IA, não só usa</p>
-              <p className="mt-1.5 leading-relaxed text-[var(--dim)]">
-                3 aplicativos próprios (Boraí, Tagged e Karmika), chatbots de IA no BotAí e pós em Engenharia de IA Aplicada. Agente, prompt e automação aqui
-                são ferramenta de trabalho dele — não moda que ele leu ontem.
-              </p>
-            </div>
-            <div>
-              <p className="font-black text-[var(--accent)]">3. Ele montou o método</p>
-              <p className="mt-1.5 leading-relaxed text-[var(--dim)]">
-                O sistema do guia foi montado pelo próprio Erling: monitorar post de recrutador, aplicar primeiro, currículo por vaga, lista diária. Você não
-                compra teoria — compra o passo a passo do que já funciona.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-8 flex flex-wrap gap-2.5">
-          {[
-            'Programa desde 2018',
-            'React 8+ · TypeScript 8+ · Next 8+ · React Native 8+',
-            'Tech lead / coordenador frontend',
-            'Experiência com design system',
-            'Delta Energia · Bosch · Unimed · 99/Didi',
-            '84 componentes em 16 dias (Unimed)',
-            'Produtos do desenvolvimento à produção',
-            '3 aplicativos próprios: Boraí · Tagged · Karmika',
-            'Chatbots de IA — BotAí · T.I.Sunami',
-            'Pós em IA Aplicada — Anhanguera',
-            'Jogos',
-            '3 livros escritos — incluindo Fissura',
-            'Tratado da Consciência Real — apptagged.com',
-          ].map((badge) => (
-            <span key={badge} className="rounded-full border border-[var(--border)] bg-[#0a1c2e] px-3.5 py-1.5 text-sm font-bold">
-              {badge}
-            </span>
-          ))}
         </div>
         <div className="mt-10">
           <BotaoComprar href={linkCompra}>QUERO APRENDER COM QUEM FAZ →</BotaoComprar>

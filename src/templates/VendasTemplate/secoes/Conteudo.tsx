@@ -1,12 +1,11 @@
-import type { VendasTemplateProps } from '../VendasTemplate.types'
-import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 
-export function Conteudo({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
+export function Conteudo() {
   return (
     <section className="mx-auto max-w-5xl px-5 py-16">
       <h2 className={s.titulo}>Dentro do guia: tudo que você recebe</h2>
-      <div className="mt-10 grid gap-4 sm:grid-cols-2">
+      <p className="mt-3 text-[var(--dim)]">Toque em um capítulo para ver o que tem nele.</p>
+      <div className="mt-6 grid items-start gap-2.5 sm:grid-cols-2">
         {[
           ['Cap. 1 · A vaga boa mora em post de recrutador', 'Onde a vaga aparece primeiro, o que buscar e como confirmar que ela está aberta de verdade.'],
           ['Cap. 2 · Sua ficha e o Prompt Mestre', 'Um prompt só, que serve para qualquer ramo: você cola a vaga e recebe encaixe, currículo ajustado e apresentação.'],
@@ -24,14 +23,11 @@ export function Conteudo({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>
           ],
           ['Cap. 6 · Os 6 prompts, biblioteca e plano de 7 dias', 'Os prompts essenciais num lugar só, mais 8 para o dia a dia: entrevista, salário, rejeição e outros.'],
         ].map(([title, body]) => (
-          <div key={title} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">
-            <h3 className="font-black">{title}</h3>
-            <p className="mt-1.5 leading-relaxed text-[var(--dim)]">{body}</p>
-          </div>
+          <details key={title} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-5 py-3">
+            <summary className="min-h-11 cursor-pointer content-center font-black">{title}</summary>
+            <p className="mt-1.5 pb-2 leading-relaxed text-[var(--dim)]">{body}</p>
+          </details>
         ))}
-      </div>
-      <div className="mt-10">
-        <BotaoComprar href={linkCompra}>QUERO USAR A IA A MEU FAVOR →</BotaoComprar>
       </div>
     </section>
   )

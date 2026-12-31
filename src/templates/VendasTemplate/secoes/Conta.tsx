@@ -1,9 +1,7 @@
-import type { VendasTemplateProps } from '../VendasTemplate.types'
-import { BotaoComprar } from './BotaoComprar'
 import { estilos as s } from '../VendasTemplate.styles'
 import { Preco } from './Preco'
 
-export function Conta({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
+export function Conta() {
   return (
     <section className="border-y border-[var(--accent)]/40 bg-[#0c1a08]">
       <div className="mx-auto max-w-5xl px-5 py-16">
@@ -24,34 +22,9 @@ export function Conta({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
             </div>
           ))}
         </div>
-        <div className="mt-8 rounded-3xl border border-[var(--border)] bg-[#0a1c2e] p-6 sm:p-8">
-          <h3 className="text-xl font-black">Tudo que você recebe, sem letra miúda</h3>
-          <ul className="mt-4 grid gap-3 leading-relaxed text-[var(--dim)] sm:grid-cols-2">
-            <li>
-              ✓ <strong className="text-[var(--text)]">PDF completo e explicado</strong>, capítulo por capítulo, pra leigo montar sozinho
-            </li>
-            <li>
-              ✓ <strong className="text-[var(--text)]">Prompt do agente monitor</strong> de 10 em 10 minutos, pronto pra colar no Muse
-            </li>
-            <li>
-              ✓ <strong className="text-[var(--text)]">Prompt da enquete profunda</strong>: o Muse te entrevista, você responde bem e ele reajusta seu LinkedIn
-              e seu currículo
-            </li>
-            <li>✓ Prompt Mestre, LinkedIn, currículo, mensagens e lista diária</li>
-            <li>✓ Checklist de ativação do agente em 30 minutos</li>
-            <li>✓ Liberação automática após o Pix: o PDF chega no seu e-mail em instantes</li>
-            <li>
-              ✓ <strong className="text-[var(--text)]">Garantia de 7 dias</strong>: não serviu pra você, reembolso total
-            </li>
-          </ul>
-          <p className="mt-5 leading-relaxed">
-            O risco de testar é <Preco /> — com garantia de reembolso. <strong>O risco de não testar é continuar no fim da fila, vaga após vaga.</strong> Qual
-            dos dois riscos você prefere correr?
-          </p>
-          <div className="mt-6">
-            <BotaoComprar href={linkCompra}>POR <Preco />, QUERO O MEU →</BotaoComprar>
-          </div>
-        </div>
+        <p className="mt-8 max-w-3xl text-lg leading-relaxed">
+          O risco de testar é <Preco />, com garantia de reembolso. <strong>O risco de não testar é continuar no fim da fila, vaga após vaga.</strong>
+        </p>
       </div>
     </section>
   )

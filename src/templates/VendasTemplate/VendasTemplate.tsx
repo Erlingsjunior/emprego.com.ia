@@ -7,7 +7,6 @@ import { CapaAbertura } from './secoes/CapaAbertura'
 import { CapaProva } from './secoes/CapaProva'
 import { Conta } from './secoes/Conta'
 import { Conteudo } from './secoes/Conteudo'
-import { Dor } from './secoes/Dor'
 import { Fecho } from './secoes/Fecho'
 import { Navegacao } from './secoes/Navegacao'
 import { Oferta } from './secoes/Oferta'
@@ -45,13 +44,12 @@ export function VendasTemplate(props: VendasTemplateProps) {
       <main>
         <Abertura linkCompra={props.linkCompra} />
         <SecaoVideo linkCompra={props.linkCompra} />
-        <Dor linkCompra={props.linkCompra} />
-        <Segredo linkCompra={props.linkCompra} />
+        <Segredo />
         <Sistema linkCompra={props.linkCompra} />
-        <Conteudo linkCompra={props.linkCompra} />
+        <Conteudo />
         <PorDentro linkCompra={props.linkCompra} />
         <Autor linkCompra={props.linkCompra} />
-        <Conta linkCompra={props.linkCompra} />
+        <Conta />
         <Oferta linkCompra={props.linkCompra} />
         <Perguntas />
         <Fecho linkCompra={props.linkCompra} />
