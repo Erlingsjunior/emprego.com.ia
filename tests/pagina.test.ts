@@ -9,7 +9,9 @@ it('os botões levam ao pagamento', () => expect(PAGINA.linkCompra).toMatch(/^ht
 it('só anuncia os dois preços cadastrados no QIAO', () => {
   expect(PRECO).toEqual({ cheio: 'R$ 29,90', rapido: 'R$ 24,90' })
   const precos = new Set([...texto.matchAll(/R\$\s?(\d+,\d{2})/g)].map((m) => m[1]))
-  expect([...precos].sort()).toEqual(['24,90', '29,90'])
+  // Preço nenhum escrito à mão: todos vêm da configuração ou da loja.
+  expect([...precos]).toEqual([])
+  expect(texto).toContain('relógio de 20 minutos')
   expect(texto).not.toMatch(/versão completa|versão normal/i)
 })
 it('não sobrou nada do modo de teste', () => expect(texto).not.toMatch(/modo de teste|simulad|gravando este vídeo/i))
