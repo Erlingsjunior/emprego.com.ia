@@ -119,7 +119,7 @@ export function CapaAbertura({ linkCompra }: Pick<VendasTemplateProps, 'linkComp
                 <strong className="text-white">Erling Sriubas</strong>, tech lead, com experiência em design system.
               </p>
               <ItensEmLinha itens={['Bosch', 'Delta Energia', 'Unimed', '99']} />
-              <ItensEmLinha forte itens={['React 8+', 'TypeScript 6+', 'Next 5+', 'Mobile 4+', '3 livros escritos', '3 aplicativos próprios', 'Chatbots de IA']} />
+              <ItensEmLinha forte itens={['React 8+', 'TypeScript 8+', 'Next 8+', 'Mobile 8+', '3 livros escritos', '3 aplicativos próprios', 'Chatbots de IA']} />
             </div>
           </div>
         </div>

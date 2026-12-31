@@ -19,3 +19,4 @@ it('promete só o que o guia de 49 páginas entrega', () => {
   expect(texto).not.toMatch(/7 capítulos|10\+ anos|pioneiro|tela por tela|e-mail do recrutador volta/i)
   expect(texto).toMatch(/O LinkedIn não permite que programas de terceiros/)
 })
+it('anos de experiência: 8+ em tudo', () => expect(texto).not.toMatch(/\b[1-7]\+/))

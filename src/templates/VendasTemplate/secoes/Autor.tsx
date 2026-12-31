@@ -15,11 +15,12 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
 
         <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-5">
           {[
-            ['8', 'anos de produção'],
+            ['8+', 'anos de produção'],
             ['8+', 'anos de React'],
-            ['6+', 'anos de TypeScript'],
-            ['5+', 'anos de Next.js'],
-            ['4+', 'anos de mobile (React Native)'],
+            ['8+', 'anos de TypeScript'],
+            ['8+', 'anos de Next.js'],
+            ['8+', 'anos de mobile (React Native)'],
+            ['8+', 'anos de design system e Storybook'],
           ].map(([big, small]) => (
             <div key={small} className="rounded-2xl border border-[var(--accent)]/40 bg-[#101f0c] p-4 text-center">
               <p className="text-3xl font-black text-[var(--accent)]">{big}</p>
@@ -63,7 +64,7 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
         <div className="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-[var(--dim)]">
           <p>
             <strong className="text-[var(--text)]">Erling Sriubas</strong> programa desde 2018 e tem experiência com{' '}
-            <strong className="text-[var(--text)]">design system</strong>. São <strong className="text-[var(--text)]">8+ anos de React, 6+ de TypeScript, 5+ de Next.js e 4+ de mobile</strong>, sempre levando
+            <strong className="text-[var(--text)]">design system</strong>. São <strong className="text-[var(--text)]">8+ anos de React, TypeScript, Next.js e React Native</strong>, sempre levando
             produto do desenvolvimento à produção. Hoje é pós-graduando em{' '}
             <strong className="text-[var(--text)]">Engenharia de IA Aplicada na Anhanguera</strong> e constrói na{' '}
             <strong className="text-[var(--text)]">T.I.Sunami</strong>, sua venture AI-first:{' '}
@@ -112,7 +113,7 @@ export function Autor({ linkCompra }: Pick<VendasTemplateProps, 'linkCompra'>) {
         <div className="mt-8 flex flex-wrap gap-2.5">
           {[
             'Programa desde 2018',
-            'React 8+ · TypeScript 6+ · Next 5+ · React Native 4+',
+            'React 8+ · TypeScript 8+ · Next 8+ · React Native 8+',
             'Tech lead / coordenador frontend',
             'Experiência com design system',
             'Delta Energia · Bosch · Unimed · 99/Didi',

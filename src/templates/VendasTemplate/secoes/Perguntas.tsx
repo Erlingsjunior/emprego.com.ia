@@ -42,7 +42,7 @@ export function Perguntas() {
             ],
             [
               'Quem é o Erling Sriubas?',
-              'Desenvolvedor e tech lead que programa desde 2018, levando produtos do desenvolvimento à produção: 8+ anos de React, 6+ de TypeScript, 5+ de Next.js e 4+ de mobile. Tem experiência com design system e passagem por Bosch, Delta Energia, Unimed e 99. Tem 3 aplicativos próprios (Boraí, Tagged/appTagg e Karmika), constrói chatbots de IA com o BotAí, é pós-graduando em Engenharia de IA Aplicada, faz jogos e já escreveu 3 livros, incluindo Fissura e o Tratado da Consciência Real, em apptagged.com/manifesto.',
+              'Desenvolvedor e tech lead que programa desde 2018, levando produtos do desenvolvimento à produção: 8+ anos de React, TypeScript, Next.js e React Native. Tem experiência com design system e passagem por Bosch, Delta Energia, Unimed e 99. Tem 3 aplicativos próprios (Boraí, Tagged/appTagg e Karmika), constrói chatbots de IA com o BotAí, é pós-graduando em Engenharia de IA Aplicada, faz jogos e já escreveu 3 livros, incluindo Fissura e o Tratado da Consciência Real, em apptagged.com/manifesto.',
             ],
             [
               'Meu LinkedIn está fraco e não sei o que escrever. E agora?',
