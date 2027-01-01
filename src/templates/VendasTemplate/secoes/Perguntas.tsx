@@ -6,7 +6,8 @@ import { ExplicacaoDoPreco, Preco } from './Preco'
 const PERGUNTAS = [
   ['Preciso saber programar?', 'Não. Você copia, cola e responde perguntas em português.'],
   ['Serve para a minha área?', 'Serve para vendas, saúde, administrativo, indústria, motorista, tecnologia e outras. Os prompts se ajustam ao seu cargo, à sua cidade e ao salário que você quer.'],
-  ['O que é o Muse? E se ele não conectar no meu LinkedIn?', 'É o assistente de IA que vira o seu agente, no celular ou no computador. O guia mostra como ligar. Se a sua conta não tiver conexão direta, ele ainda monta a lista com os links e os textos prontos, e você clica e envia. Se ela não permitir olhar a cada 10 minutos, ele avisa qual é o menor intervalo.'],
+  ['O que é o Muse? Preciso pagar por ele?', 'É o agente de IA da Meta, a dona do Instagram e do WhatsApp. Funciona em português, no celular e no computador. Tem versão gratuita, com limite de uso, e planos pagos para quem quiser usar mais. Dá para começar sem pagar nada além do guia.'],
+  ['E se ele não conectar no meu LinkedIn?', 'Se a sua conta não tiver conexão direta, ele ainda monta a lista com os links e os textos prontos, e você clica e envia. Se ela não permitir olhar a cada 10 minutos, ele avisa qual é o menor intervalo.'],
   ['O LinkedIn permite isso?', 'O LinkedIn não permite que programas de terceiros automatizem ações na conta e pode restringir quem usa. Por isso o guia ensina o jeito mais seguro: o agente acha, dá a nota e escreve, e quem clica e envia é você. Ligar o automático é uma escolha sua.'],
   ['Isso garante emprego?', 'Não, e desconfie de quem garante. O que ele faz é você ver a vaga mais cedo e responder melhor. A entrevista continua sendo sua.'],
   ['Como eu recebo?', 'No seu e-mail, logo depois que o pagamento é confirmado. Pelo mesmo link você responde às perguntas e baixa os seus prompts.'],
