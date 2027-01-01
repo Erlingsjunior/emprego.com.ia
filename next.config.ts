@@ -6,7 +6,11 @@ const config: NextConfig = {
   poweredByHeader: false,
   turbopack: { root: import.meta.dirname },
   async redirects() {
-    return [{ source: '/', destination: '/emprego', basePath: false, permanent: false }]
+    return [
+      { source: '/', destination: '/emprego', basePath: false, permanent: false },
+      // A segunda página foi juntada à primeira. Quem tem o endereço antigo cai na nova.
+      { source: '/guia', destination: '/', permanent: false },
+    ]
   },
   async headers() {
     return [{ source: '/:path*', headers: [

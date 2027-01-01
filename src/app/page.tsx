@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { PAGINA } from '@/config'
-import { CapaVendas } from '@/templates/VendasTemplate'
+import { VendasTemplate } from '@/templates/VendasTemplate'
 
 const titulo = 'Emprego com IA: LinkedIn no Automático'
 const descricao = 'Guia passo a passo do Erling Sriubas para montar um agente de IA que vigia os posts de recrutadores no LinkedIn e ajuda você a aplicar primeiro.'
@@ -13,5 +13,5 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  return <CapaVendas {...PAGINA} />
+  return <VendasTemplate {...PAGINA} />
 }

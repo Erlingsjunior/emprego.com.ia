@@ -1,2 +1,2 @@
-export { CapaVendas, VendasTemplate } from './VendasTemplate'
+export { VendasTemplate } from './VendasTemplate'
 export type { VendasTemplateProps } from './VendasTemplate.types'
